@@ -730,9 +730,6 @@
   .marquee-track span.sep { color: var(--gold); }
   @keyframes marquee { from{transform:translateX(0)} to{transform:translateX(-50%)} }
 
-  .objfit{
-    object-fit:contain;
-  }
   /* Responsive */
   @media (max-width: 768px) {
     .nav-links { display: none; }
@@ -1033,12 +1030,13 @@
   <h2 class="contact-title">開始您的古城之旅</h2>
   <p class="contact-subtitle">撥打預約專線，我們為您量身安排最完美的台南慢遊體驗</p>
   <a href="tel:0983471364" class="contact-phone">
-    📞 0983 · 471 · 364
+    📞 0983471364
   </a>
   <div class="contact-info">
     <div class="info-item">
       <strong>服務地點</strong>
       台南市府城古鎮區域
+      (台南市府城古城區大王路100號)
     </div>
     <div class="info-item">
       <strong>服務時間</strong>
@@ -1131,7 +1129,7 @@ document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 const modalData = {
   powerbank: {
     title: '行動電源租賃 · 府城電騎',
-    img: 'IMG_0744.png',
+    img: '1.png',
     content: `
       <p class="modal-desc">
         告別手機沒電的煩惱！台南府城電騎推出共享行動電源服務，<br>
@@ -1151,7 +1149,7 @@ const modalData = {
   },
   bicycle: {
     title: '自行車古鎮之旅 · 穿梭古巷',
-    img: '62322070-52A4-473F-AEB8-A5B0249DB150.png',
+    img: '2.png',
     content: `
       <p class="modal-desc">
         騎上復古自行車，以悠閒的速度穿梭台南古老巷弄，<br>
@@ -1179,7 +1177,7 @@ const modalData = {
   },
   escooter: {
     title: '電動車古鎮之旅 · 尊享體驗',
-    img: 'IMG_0743.png',
+    img: '3.png',
     content: `
       <p class="modal-desc">
         乘坐復古電動車，以最輕鬆的方式遊覽台南府城的每個角落。<br>
