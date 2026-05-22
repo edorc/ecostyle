@@ -730,6 +730,9 @@
   .marquee-track span.sep { color: var(--gold); }
   @keyframes marquee { from{transform:translateX(0)} to{transform:translateX(-50%)} }
 
+  .objfit{
+    object-fit:contain;
+  }
   /* Responsive */
   @media (max-width: 768px) {
     .nav-links { display: none; }
@@ -846,7 +849,7 @@
     <div class="service-card reveal reveal-delay-1" onclick="openModal('powerbank')">
       <div class="card-top-border"></div>
       <div class="card-img-wrap">
-        <img src="3.png" alt="行動電源租賃" loading="lazy">
+        <img src="3.png" alt="行動電源租賃" loading="eager" class="objfit">
         <div class="card-img-overlay"></div>
         <div class="card-img-label">行動電源租賃</div>
       </div>
@@ -871,7 +874,7 @@
     <div class="service-card reveal reveal-delay-2" onclick="openModal('bicycle')">
       <div class="card-top-border"></div>
       <div class="card-img-wrap">
-        <img src="62322070-52A4-473F-AEB8-A5B0249DB150.png" alt="自行車古鎮之旅" loading="lazy">
+        <img src="1.png" alt="自行車古鎮之旅" loading="eager" class="objfit">
         <div class="card-img-overlay"></div>
         <div class="card-img-label">自行車古鎮之旅</div>
       </div>
@@ -896,7 +899,7 @@
     <div class="service-card reveal reveal-delay-3" onclick="openModal('escooter')">
       <div class="card-top-border"></div>
       <div class="card-img-wrap">
-        <img src="IMG_0743.png" alt="電動車古鎮之旅" loading="lazy">
+        <img src="2.png" alt="電動車古鎮之旅" loading="eager" class="objfit">
         <div class="card-img-overlay"></div>
         <div class="card-img-label">電動車古鎮之旅</div>
       </div>
